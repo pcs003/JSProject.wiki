@@ -1,6 +1,17 @@
+* /dist
 * /src
   * /assets
   * index.js
   * /scripts
   * /styles
     * index.scss
+* index.html
+* .gitignore
+* node_modules
+* package.json
+* package.lock.json
+* postcss.config.js
+* README.md
+* webpack.common.js
+* webpack.dev.js
+* webpack.prod.js
