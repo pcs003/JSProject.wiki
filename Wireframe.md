@@ -1,6 +1,6 @@
 * /src
   * /assets
-  *index.js
-  */scripts
-  */styles
-    *index.scss
+  * index.js
+  * /scripts
+  * /styles
+    * index.scss
